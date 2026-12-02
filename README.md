@@ -66,7 +66,7 @@ Works on any symbol and any chart timeframe lower than the timeframes you enable
 ## Inputs at a glance
 
 - **Oscillator** — MACD fast/slow/signal lengths and source · Stochastic %K/%D lengths and smoothing
-- **Divergence rules** — pivot left/right, minimum and maximum bars between pivots
+- **Divergence rules** — pivot left/right bars, minimum and maximum bars between pivots
 - **Risk levels** — ATR length, SL buffer (× ATR beyond the swing), TP1 / TP2 R-multiples, level line length
 - **Timeframes** — 8 slots, each a dropdown + enable toggle
 
